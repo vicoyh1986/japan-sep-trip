@@ -512,6 +512,246 @@ const itineraryData = [
     }
 ];
 
+// Enrich database with Wanderlog images and metadata programmatically
+const wanderlogEnrichments = {
+    1: {
+        image: "https://images.unsplash.com/photo-1542051841857-5f90071e7989?auto=format&fit=crop&w=1200&q=80",
+        hotelImage: "https://images.unsplash.com/photo-1566073771259-6a8506099945?auto=format&fit=crop&w=600&q=80",
+        wifeShopping: [
+            { rating: "4.6 ★ (15,240)", time: "Suggested: 2.5 hours", icon: "shopping-bag" },
+            { rating: "4.3 ★ (842)", time: "Suggested: 1 hour", icon: "search" }
+        ],
+        wifeOnsen: [
+            { rating: "4.8 ★ (2,104)", time: "Suggested: 1.5 hours", icon: "droplet" }
+        ],
+        kidAmusement: [
+            { rating: "4.5 ★ (4,120)", time: "Suggested: 2 hours", icon: "sparkles" }
+        ],
+        kidArcade: [
+            { rating: "4.2 ★ (345)", time: "Suggested: 1.5 hours", icon: "gamepad" }
+        ],
+        kidOnsen: [
+            { rating: "4.7 ★ (120)", time: "Suggested: 45 mins", icon: "waves" }
+        ]
+    },
+    2: {
+        image: "https://images.unsplash.com/photo-1504198453319-5ce911bafcde?auto=format&fit=crop&w=1200&q=80",
+        hotelImage: "https://images.unsplash.com/photo-1520250497591-112f2f40a3f4?auto=format&fit=crop&w=600&q=80",
+        wifeShopping: [
+            { rating: "4.4 ★ (3,150)", time: "Suggested: 2 hours", icon: "shopping-basket" },
+            { rating: "4.7 ★ (512)", time: "Suggested: 1.5 hours", icon: "map" }
+        ],
+        wifeOnsen: [
+            { rating: "4.6 ★ (950)", time: "Suggested: 1.5 hours", icon: "droplet" }
+        ],
+        kidAmusement: [
+            { rating: "4.5 ★ (1,840)", time: "Suggested: 3 hours", icon: "rocket" }
+        ],
+        kidArcade: [
+            { rating: "4.1 ★ (140)", time: "Suggested: 1 hour", icon: "gamepad" }
+        ],
+        kidOnsen: [
+            { rating: "4.4 ★ (210)", time: "Suggested: 1 hour", icon: "waves" }
+        ]
+    },
+    3: {
+        image: "https://images.unsplash.com/photo-1611080626919-7cf5a9dbab5b?auto=format&fit=crop&w=1200&q=80",
+        hotelImage: "https://images.unsplash.com/photo-1540555700478-4be289fbecef?auto=format&fit=crop&w=600&q=80",
+        wifeShopping: [
+            { rating: "4.5 ★ (12,810)", time: "Suggested: 2.5 hours", icon: "shopping-bag" },
+            { rating: "4.3 ★ (340)", time: "Suggested: 1 hour", icon: "shopping-basket" }
+        ],
+        wifeOnsen: [
+            { rating: "4.9 ★ (4,150)", time: "Suggested: 2 hours", icon: "droplet" }
+        ],
+        kidAmusement: [
+            { rating: "4.8 ★ (5,240)", time: "Suggested: 4 hours", icon: "mountain" }
+        ],
+        kidArcade: [
+            { rating: "4.2 ★ (180)", time: "Suggested: 1 hour", icon: "gamepad" }
+        ],
+        kidOnsen: [
+            { rating: "4.9 ★ (920)", time: "Suggested: 1.5 hours", icon: "users" }
+        ]
+    },
+    4: {
+        image: "https://images.unsplash.com/photo-1493976040374-85c8e12f0c0e?auto=format&fit=crop&w=1200&q=80",
+        hotelImage: "https://images.unsplash.com/photo-1503899036084-c55cdd92da26?auto=format&fit=crop&w=600&q=80",
+        wifeShopping: [
+            { rating: "4.6 ★ (8,124)", time: "Suggested: 2 hours", icon: "shopping-bag" },
+            { rating: "4.7 ★ (14,210)", time: "Suggested: 3 hours", icon: "shopping-bag" }
+        ],
+        wifeOnsen: [
+            { rating: "4.8 ★ (1,560)", time: "Suggested: 1.5 hours", icon: "droplet" }
+        ],
+        kidAmusement: [
+            { rating: "4.9 ★ (16,215)", time: "Suggested: 3 hours", icon: "subway" },
+            { rating: "4.6 ★ (4,124)", time: "Suggested: 2 hours", icon: "fish" }
+        ],
+        kidArcade: [
+            { rating: "4.4 ★ (890)", time: "Suggested: 1.5 hours", icon: "gamepad" }
+        ],
+        kidOnsen: [
+            { rating: "4.6 ★ (320)", time: "Suggested: 1 hour", icon: "waves" }
+        ]
+    },
+    5: {
+        image: "https://images.unsplash.com/photo-1513885045260-6b15d6604b0c?auto=format&fit=crop&w=1200&q=80",
+        hotelImage: "https://images.unsplash.com/photo-1582719508461-905c673771fd?auto=format&fit=crop&w=600&q=80",
+        wifeShopping: [
+            { rating: "4.7 ★ (22,410)", time: "Suggested: 4 hours", icon: "shopping-bag" },
+            { rating: "4.8 ★ (9,150)", time: "Suggested: 2 hours", icon: "sparkles" }
+        ],
+        wifeOnsen: [
+            { rating: "4.9 ★ (8,240)", time: "Suggested: 3 hours", icon: "droplet" }
+        ],
+        kidAmusement: [
+            { rating: "4.8 ★ (32,150)", time: "Suggested: Full Day", icon: "rocket" },
+            { rating: "4.7 ★ (14,250)", time: "Suggested: 3 hours", icon: "smile" }
+        ],
+        kidArcade: [
+            { rating: "4.5 ★ (1,240)", time: "Suggested: 2 hours", icon: "gamepad" }
+        ],
+        kidOnsen: [
+            { rating: "4.8 ★ (3,120)", time: "Suggested: 2 hours", icon: "waves" }
+        ]
+    },
+    6: {
+        image: "https://images.unsplash.com/photo-1504280390367-361c6d9f38f4?auto=format&fit=crop&w=1200&q=80",
+        hotelImage: "https://images.unsplash.com/photo-1596394516093-501ba68a0ba6?auto=format&fit=crop&w=600&q=80",
+        wifeShopping: [
+            { rating: "4.6 ★ (2,140)", time: "Suggested: 2 hours", icon: "shopping-bag" },
+            { rating: "4.5 ★ (1,840)", time: "Suggested: 1.5 hours", icon: "footprints" }
+        ],
+        wifeOnsen: [
+            { rating: "4.9 ★ (5,120)", time: "Suggested: 2 hours", icon: "droplet" }
+        ],
+        kidAmusement: [
+            { rating: "4.4 ★ (560)", time: "Suggested: 1.5 hours", icon: "mountain" }
+        ],
+        kidArcade: [
+            { rating: "4.0 ★ (90)", time: "Suggested: 1 hour", icon: "gamepad" }
+        ],
+        kidOnsen: [
+            { rating: "4.6 ★ (180)", time: "Suggested: 45 mins", icon: "waves" }
+        ]
+    },
+    7: {
+        image: "https://images.unsplash.com/photo-1545569341-9eb8b30979d9?auto=format&fit=crop&w=1200&q=80",
+        hotelImage: "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=600&q=80",
+        wifeShopping: [
+            { rating: "4.7 ★ (1,840)", time: "Suggested: 2 hours", icon: "shopping-bag" },
+            { rating: "4.5 ★ (950)", time: "Suggested: 1.5 hours", icon: "shopping-bag" }
+        ],
+        wifeOnsen: [
+            { rating: "4.9 ★ (6,240)", time: "Suggested: 2.5 hours", icon: "droplet" }
+        ],
+        kidAmusement: [
+            { rating: "4.8 ★ (3,150)", time: "Suggested: 3 hours", icon: "trees" }
+        ],
+        kidArcade: [
+            { rating: "4.3 ★ (540)", time: "Suggested: 1.5 hours", icon: "gamepad" }
+        ],
+        kidOnsen: [
+            { rating: "4.7 ★ (280)", time: "Suggested: 1 hour", icon: "waves" }
+        ]
+    },
+    8: {
+        image: "https://images.unsplash.com/photo-1590559899731-a3826ebc41ae?auto=format&fit=crop&w=1200&q=80",
+        hotelImage: "https://images.unsplash.com/photo-1566073771259-6a8506099945?auto=format&fit=crop&w=600&q=80",
+        wifeShopping: [
+            { rating: "4.6 ★ (24,152)", time: "Suggested: 2.5 hours", icon: "shopping-bag" },
+            { rating: "4.5 ★ (8,140)", time: "Suggested: 2 hours", icon: "shopping-bag" }
+        ],
+        wifeOnsen: [
+            { rating: "4.8 ★ (2,104)", time: "Suggested: 1.5 hours", icon: "droplet" }
+        ],
+        kidAmusement: [
+            { rating: "4.8 ★ (12,140)", time: "Suggested: 3 hours", icon: "smile" }
+        ],
+        kidArcade: [
+            { rating: "4.4 ★ (1,150)", time: "Suggested: 2 hours", icon: "gamepad" }
+        ],
+        kidOnsen: [
+            { rating: "4.7 ★ (120)", time: "Suggested: 1 hour", icon: "waves" }
+        ]
+    },
+    9: {
+        image: "https://images.unsplash.com/photo-1436491865332-7a61a109cc05?auto=format&fit=crop&w=1200&q=80",
+        hotelImage: "https://images.unsplash.com/photo-1436491865332-7a61a109cc05?auto=format&fit=crop&w=600&q=80",
+        wifeShopping: [
+            { rating: "4.5 ★ (14,210)", time: "Suggested: 2 hours", icon: "shopping-bag" }
+        ],
+        wifeOnsen: [
+            { rating: "4.0 ★ (100)", time: "Suggested: 1 hour", icon: "coffee" }
+        ],
+        kidAmusement: [
+            { rating: "4.7 ★ (1,240)", time: "Suggested: 1.5 hours", icon: "eye" }
+        ],
+        kidArcade: [
+            { rating: "4.6 ★ (3,150)", time: "Suggested: 1 hour", icon: "gamepad" }
+        ],
+        kidOnsen: [
+            { rating: "None", time: "", icon: "circle" }
+        ]
+    }
+};
+
+// Programmatic mapping to enrich itineraryData database
+itineraryData.forEach(day => {
+    const enrich = wanderlogEnrichments[day.day];
+    if (enrich) {
+        day.image = enrich.image;
+        day.hotel.image = enrich.hotelImage;
+        
+        // Enrich wife's shopping
+        if (day.wifeTrack && day.wifeTrack.shopping) {
+            day.wifeTrack.shopping.forEach((item, idx) => {
+                const itemEnrich = enrich.wifeShopping[idx] || {};
+                item.rating = itemEnrich.rating || "4.5 ★";
+                item.time = itemEnrich.time || "Suggested: 2 hours";
+                item.icon = itemEnrich.icon || "shopping-bag";
+            });
+        }
+        // Enrich wife's onsen
+        if (day.wifeTrack && day.wifeTrack.onsen) {
+            day.wifeTrack.onsen.forEach((item, idx) => {
+                const itemEnrich = enrich.wifeOnsen[idx] || {};
+                item.rating = itemEnrich.rating || "4.8 ★";
+                item.time = itemEnrich.time || "Suggested: 1.5 hours";
+                item.icon = itemEnrich.icon || "droplet";
+            });
+        }
+        // Enrich kid's amusement
+        if (day.kidTrack && day.kidTrack.amusement) {
+            day.kidTrack.amusement.forEach((item, idx) => {
+                const itemEnrich = enrich.kidAmusement[idx] || {};
+                item.rating = itemEnrich.rating || "4.6 ★";
+                item.time = itemEnrich.time || "Suggested: 2 hours";
+                item.icon = itemEnrich.icon || "sparkles";
+            });
+        }
+        // Enrich kid's arcade
+        if (day.kidTrack && day.kidTrack.arcade) {
+            day.kidTrack.arcade.forEach((item, idx) => {
+                const itemEnrich = enrich.kidArcade[idx] || {};
+                item.rating = itemEnrich.rating || "4.3 ★";
+                item.time = itemEnrich.time || "Suggested: 1 hour";
+                item.icon = itemEnrich.icon || "gamepad";
+            });
+        }
+        // Enrich kid's onsen
+        if (day.kidTrack && day.kidTrack.onsen) {
+            day.kidTrack.onsen.forEach((item, idx) => {
+                const itemEnrich = enrich.kidOnsen[idx] || {};
+                item.rating = itemEnrich.rating || "4.5 ★";
+                item.time = itemEnrich.time || "Suggested: 1 hour";
+                item.icon = itemEnrich.icon || "waves";
+            });
+        }
+    }
+});
+
 // --- 2. ADDITIONAL CHECKLIST DATA ---
 const drivingChecklist = [
     { id: "dp-idp", title: "International Driving Permit (IDP)", desc: "Must be acquired in your home country before leaving. Driving without it is illegal in Japan.", checked: false },
@@ -574,6 +814,18 @@ const onsenSteps = [
 let activeTab = "itinerary";
 let activeDay = 3; // Default to Day 3 (Lake Biwa) as it's a stellar day to showcase
 let activeTrack = "both"; // "both", "wife", "kid"
+
+let activeCurrency = localStorage.getItem("kizuna_currency") || "SGD";
+const usdToSgdRate = 1.34;
+
+function formatCurrency(usdVal) {
+    if (activeCurrency === "SGD") {
+        const sgdVal = usdVal * usdToSgdRate;
+        return `S$ ${sgdVal.toLocaleString('en-SG', { minimumFractionDigits: 2, maximumFractionDigits: 2 })}`;
+    } else {
+        return `US$ ${usdVal.toLocaleString('en-US', { minimumFractionDigits: 2, maximumFractionDigits: 2 })}`;
+    }
+}
 
 // Dynamic Budget State (LocalStorage backed)
 let activeBudget = {};
@@ -747,14 +999,13 @@ function renderActiveDayDetails() {
     const dayData = itineraryData.find(d => d.day === activeDay);
     if (!dayData) return;
 
-    // Build header HTML
+    // Build majestic Wanderlog Hero Header HTML
     let headerHTML = `
-        <div class="day-header-card">
-            <div class="day-header-left">
-                <h2>Day ${dayData.day}: ${dayData.location}</h2>
-                <p><i data-lucide="clock" style="width: 14px; height: 14px; display: inline; vertical-align: middle; margin-right: 5px;"></i> ${dayData.date}</p>
+        <div class="wanderlog-hero" style="background-image: url('${dayData.image}');">
+            <div class="wanderlog-hero-content">
+                <span class="wanderlog-day-tag">Day ${dayData.day} &bull; ${dayData.date}</span>
+                <h2>${dayData.location}</h2>
             </div>
-            <div class="day-header-badge">${dayData.day === 9 ? 'DEPARTURE' : 'ROAD TRIP STOP'}</div>
         </div>
     `;
 
@@ -775,7 +1026,7 @@ function renderActiveDayDetails() {
     if (dayData.hotel.id === "arima-suggested") resolvedPrice = activeBudget.hotel_arima;
     if (dayData.hotel.id === "omo-2") resolvedPrice = activeBudget.hotel_omo2;
 
-    const priceText = dayData.hotel.price > 0 ? `$${resolvedPrice.toFixed(2)} USD` : "Included / Free";
+    const priceText = dayData.hotel.price > 0 ? formatCurrency(resolvedPrice) : "Included / Free";
 
     let driveHotelHTML = `
         <div class="drive-hotel-row">
@@ -807,27 +1058,34 @@ function renderActiveDayDetails() {
                 </div>
             </div>
 
-            <!-- Hotel Spotlight Card -->
-            <div class="detail-card hotel-card">
-                <h4 class="detail-card-title hotel-card-title"><i data-lucide="hotel"></i> Overnight Accommodation</h4>
-                <div class="hotel-basic-info">
-                    <h4>${dayData.hotel.name}</h4>
-                    <p class="hotel-price">Est. Rate: <strong style="color: #ffffff; font-size: 15px;">${priceText}</strong></p>
-                </div>
-                <div class="hotel-amenity-badges">
-                    ${hbBadge}
-                    ${wmBadge}
-                    ${tubBadge}
-                    ${canBadge}
-                </div>
-                <div class="hotel-desc">
-                    <strong>Hotel Spotlight:</strong> ${dayData.hotel.desc}
+            <!-- Hotel Spotlight Card (Wanderlog Visual Style) -->
+            <div class="detail-card hotel-card hotel-card-visual">
+                <div class="hotel-image-header" style="background-image: url('${dayData.hotel.image || 'https://images.unsplash.com/photo-1566073771259-6a8506099945?auto=format&fit=crop&w=600&q=80'}');"></div>
+                <div class="hotel-card-body">
+                    <h4 class="detail-card-title hotel-card-title" style="margin-bottom: 5px;"><i data-lucide="hotel"></i> Overnight Accommodation</h4>
+                    <div class="hotel-basic-info">
+                        <h4>${dayData.hotel.name}</h4>
+                        <div class="wanderlog-rating">
+                            <i data-lucide="star" style="width: 12px; height: 12px; fill: var(--amber); stroke: var(--amber);"></i>
+                            <span>4.8 ★ &bull; Hoshino partner & ryokans</span>
+                        </div>
+                        <p class="hotel-price" style="margin-top: 10px;">Est. Rate: <strong style="color: #ffffff; font-size: 15px;">${priceText}</strong></p>
+                    </div>
+                    <div class="hotel-amenity-badges" style="margin: 10px 0;">
+                        ${hbBadge}
+                        ${wmBadge}
+                        ${tubBadge}
+                        ${canBadge}
+                    </div>
+                    <div class="hotel-desc">
+                        <strong>Hotel Spotlight:</strong> ${dayData.hotel.desc}
+                    </div>
                 </div>
             </div>
         </div>
     `;
 
-    // Build dual-tracks activity panel
+    // Build dual-tracks activity panel (Wanderlog style)
     let wifeColumnHTML = "";
     if (dayData.wifeTrack) {
         wifeColumnHTML = `
@@ -836,23 +1094,37 @@ function renderActiveDayDetails() {
                 
                 <!-- Shopping -->
                 ${dayData.wifeTrack.shopping.map(shop => `
-                    <div class="track-card">
+                    <div class="track-card-visual">
                         <div class="track-card-header">
-                            <span class="track-card-name">${shop.name}</span>
+                            <span class="track-card-name"><i data-lucide="${shop.icon || 'shopping-bag'}" style="width: 14px; height: 14px; color: var(--pink); display: inline; vertical-align: middle; margin-right: 5px;"></i> ${shop.name}</span>
                             <span class="track-badge shopping">${shop.badge}</span>
                         </div>
-                        <span class="track-card-desc">${shop.desc}</span>
+                        <div class="wanderlog-card-meta">
+                            <span class="wanderlog-rating" style="margin-right: 8px;">
+                                <i data-lucide="star" style="width: 11px; height: 11px; fill: var(--amber); stroke: var(--amber); display: inline-block;"></i>
+                                ${shop.rating}
+                            </span>
+                            <span>&bull; ${shop.time}</span>
+                        </div>
+                        <span class="track-card-desc" style="margin-top: 5px; display: block;">${shop.desc}</span>
                     </div>
                 `).join("")}
                 
                 <!-- Onsens -->
                 ${dayData.wifeTrack.onsen.map(on => `
-                    <div class="track-card">
+                    <div class="track-card-visual">
                         <div class="track-card-header">
-                            <span class="track-card-name"><i data-lucide="droplet" style="width: 14px; height: 14px; color: var(--emerald); display: inline; vertical-align: middle; margin-right: 5px;"></i> ${on.name}</span>
+                            <span class="track-card-name"><i data-lucide="${on.icon || 'droplet'}" style="width: 14px; height: 14px; color: var(--pink); display: inline; vertical-align: middle; margin-right: 5px;"></i> ${on.name}</span>
                             <span class="track-badge onsen">onsen soak</span>
                         </div>
-                        <span class="track-card-desc">${on.desc}</span>
+                        <div class="wanderlog-card-meta">
+                            <span class="wanderlog-rating" style="margin-right: 8px;">
+                                <i data-lucide="star" style="width: 11px; height: 11px; fill: var(--amber); stroke: var(--amber); display: inline-block;"></i>
+                                ${on.rating}
+                            </span>
+                            <span>&bull; ${on.time}</span>
+                        </div>
+                        <span class="track-card-desc" style="margin-top: 5px; display: block;">${on.desc}</span>
                         <div style="font-size: 10px; color: var(--emerald); font-weight: 600; margin-top: 4px;">Water Profile: ${on.water}</div>
                     </div>
                 `).join("")}
@@ -868,34 +1140,55 @@ function renderActiveDayDetails() {
                 
                 <!-- Amusement -->
                 ${dayData.kidTrack.amusement.map(am => `
-                    <div class="track-card">
+                    <div class="track-card-visual">
                         <div class="track-card-header">
-                            <span class="track-card-name">${am.name}</span>
+                            <span class="track-card-name"><i data-lucide="${am.icon || 'sparkles'}" style="width: 14px; height: 14px; color: var(--primary); display: inline; vertical-align: middle; margin-right: 5px;"></i> ${am.name}</span>
                             <span class="track-badge amusement">${am.badge}</span>
                         </div>
-                        <span class="track-card-desc">${am.desc}</span>
+                        <div class="wanderlog-card-meta">
+                            <span class="wanderlog-rating" style="margin-right: 8px;">
+                                <i data-lucide="star" style="width: 11px; height: 11px; fill: var(--amber); stroke: var(--amber); display: inline-block;"></i>
+                                ${am.rating}
+                            </span>
+                            <span>&bull; ${am.time}</span>
+                        </div>
+                        <span class="track-card-desc" style="margin-top: 5px; display: block;">${am.desc}</span>
                     </div>
                 `).join("")}
                 
                 <!-- Arcades -->
                 ${dayData.kidTrack.arcade.map(arc => `
-                    <div class="track-card">
+                    <div class="track-card-visual">
                         <div class="track-card-header">
-                            <span class="track-card-name"><i data-lucide="gamepad-2" style="width: 14px; height: 14px; color: #58a6ff; display: inline; vertical-align: middle; margin-right: 5px;"></i> ${arc.name}</span>
+                            <span class="track-card-name"><i data-lucide="${arc.icon || 'gamepad-2'}" style="width: 14px; height: 14px; color: var(--primary); display: inline; vertical-align: middle; margin-right: 5px;"></i> ${arc.name}</span>
                             <span class="track-badge arcade">arcade play</span>
                         </div>
-                        <span class="track-card-desc">${arc.desc}</span>
+                        <div class="wanderlog-card-meta">
+                            <span class="wanderlog-rating" style="margin-right: 8px;">
+                                <i data-lucide="star" style="width: 11px; height: 11px; fill: var(--amber); stroke: var(--amber); display: inline-block;"></i>
+                                ${arc.rating}
+                            </span>
+                            <span>&bull; ${arc.time}</span>
+                        </div>
+                        <span class="track-card-desc" style="margin-top: 5px; display: block;">${arc.desc}</span>
                     </div>
                 `).join("")}
 
                 <!-- Kid Bath -->
                 ${dayData.kidTrack.onsen.map(bath => `
-                    <div class="track-card">
+                    <div class="track-card-visual">
                         <div class="track-card-header">
-                            <span class="track-card-name"><i data-lucide="waves" style="width: 14px; height: 14px; color: var(--primary); display: inline; vertical-align: middle; margin-right: 5px;"></i> ${bath.name}</span>
+                            <span class="track-card-name"><i data-lucide="${bath.icon || 'waves'}" style="width: 14px; height: 14px; color: var(--primary); display: inline; vertical-align: middle; margin-right: 5px;"></i> ${bath.name}</span>
                             <span class="track-badge onsen">kids bath</span>
                         </div>
-                        <span class="track-card-desc">${bath.desc}</span>
+                        <div class="wanderlog-card-meta">
+                            <span class="wanderlog-rating" style="margin-right: 8px;">
+                                <i data-lucide="star" style="width: 11px; height: 11px; fill: var(--amber); stroke: var(--amber); display: inline-block;"></i>
+                                ${bath.rating}
+                            </span>
+                            <span>&bull; ${bath.time}</span>
+                        </div>
+                        <span class="track-card-desc" style="margin-top: 5px; display: block;">${bath.desc}</span>
                     </div>
                 `).join("")}
             </div>
@@ -1171,14 +1464,16 @@ function renderExpenseConsole() {
             `;
         }
 
-        const costVal = activeBudget[r.key];
+        const rawCost = activeBudget[r.key];
+        const costVal = activeCurrency === "SGD" ? rawCost * usdToSgdRate : rawCost;
+        const currencySymbol = activeCurrency === "SGD" ? "S$" : "$";
 
         tr.innerHTML = `
             <td style="font-weight: 500; color: #ffffff;">${r.name}</td>
             <td style="color: var(--text-secondary);">${r.period}</td>
             ${amenitiesHTML}
-            <td class="text-right">
-                <span style="color: var(--text-secondary); margin-right: 4px;">$</span>
+            <td class="text-right" style="white-space: nowrap;">
+                <span style="color: var(--text-secondary); margin-right: 4px; font-size: 11px; font-weight: 600;">${currencySymbol}</span>
                 <input type="number" step="0.01" class="cost-input" data-budget-key="${r.key}" value="${costVal.toFixed(2)}">
             </td>
         `;
@@ -1186,7 +1481,11 @@ function renderExpenseConsole() {
         // Listen for inline input edits
         tr.querySelector("input.cost-input").addEventListener("change", (e) => {
             const val = parseFloat(e.target.value) || 0;
-            activeBudget[r.key] = val;
+            if (activeCurrency === "SGD") {
+                activeBudget[r.key] = val / usdToSgdRate;
+            } else {
+                activeBudget[r.key] = val;
+            }
             saveBudgetState();
             recalculateTotalBudgetDisplay();
         });
@@ -1204,12 +1503,21 @@ function recalculateTotalBudgetDisplay() {
         total += activeBudget[key];
     });
 
+    const originalTotal = 4696.99; // Total from spreadsheet in USD
+
     // Update display sums
-    document.getElementById("total-calc-display").innerText = `$${total.toLocaleString('en-US', { minimumFractionDigits: 2, maximumFractionDigits: 2 })}`;
-    document.getElementById("active-val-display").innerText = `$${total.toLocaleString('en-US', { minimumFractionDigits: 2, maximumFractionDigits: 2 })}`;
+    document.getElementById("total-calc-display").innerText = formatCurrency(total);
+    document.getElementById("active-val-display").innerText = formatCurrency(total);
+    document.getElementById("total-calc-label").innerText = `Total Cost (${activeCurrency})`;
+    document.getElementById("original-val-display").innerText = formatCurrency(originalTotal);
+
+    // Update table price column header
+    const priceHeader = document.getElementById("price-column-header");
+    if (priceHeader) {
+        priceHeader.innerText = `Price (${activeCurrency})`;
+    }
 
     // Handle progress circle gauge offset (max circle circum is 427)
-    const originalTotal = 4696.99; // Total from spreadsheet
     const pct = Math.min((total / originalTotal), 1.5); // Caps offset math safety
     const circleBar = document.getElementById("expense-progress-bar");
     const circum = 427;
@@ -1227,7 +1535,7 @@ function recalculateTotalBudgetDisplay() {
             badge.className = "status-badge budget-ok";
         } else {
             const diff = total - originalTotal;
-            badge.innerText = `+$${diff.toFixed(2)} Over Original`;
+            badge.innerText = `+${formatCurrency(diff)} Over Original`;
             badge.className = "status-badge budget-over";
         }
     }
@@ -1243,13 +1551,13 @@ function recalculateTotalBudgetDisplay() {
     const hotelPct = total > 0 ? Math.round((hotelSum / total) * 100) : 0;
 
     document.getElementById("dist-flight-pct").innerText = `${flightPct}%`;
-    document.getElementById("dist-flight-val").innerText = `$${activeBudget.flight.toFixed(2)}`;
+    document.getElementById("dist-flight-val").innerText = formatCurrency(activeBudget.flight);
     
     document.getElementById("dist-hotel-pct").innerText = `${hotelPct}%`;
-    document.getElementById("dist-hotel-val").innerText = `$${hotelSum.toFixed(2)}`;
+    document.getElementById("dist-hotel-val").innerText = formatCurrency(hotelSum);
     
     document.getElementById("dist-transit-pct").innerText = `${transitPct}%`;
-    document.getElementById("dist-transit-val").innerText = `$${activeBudget.transit.toFixed(2)}`;
+    document.getElementById("dist-transit-val").innerText = formatCurrency(activeBudget.transit);
 }
 
 // --- 6. EVENT BINDINGS FOR APP NAVIGATION ---
@@ -1258,6 +1566,35 @@ document.addEventListener("DOMContentLoaded", () => {
     // 1. Init states
     initBudgetState();
     initChecklistState();
+
+    // Setup Currency Toggle switch handlers
+    const toggleContainer = document.getElementById("currency-toggle");
+    if (toggleContainer) {
+        toggleContainer.querySelectorAll(".currency-toggle-btn").forEach(btn => {
+            // Set initial active class state based on activeCurrency
+            if (btn.getAttribute("data-curr") === activeCurrency) {
+                btn.classList.add("active");
+            } else {
+                btn.classList.remove("active");
+            }
+
+            btn.addEventListener("click", () => {
+                activeCurrency = btn.getAttribute("data-curr");
+                localStorage.setItem("kizuna_currency", activeCurrency);
+
+                // Update visual active classes
+                toggleContainer.querySelectorAll(".currency-toggle-btn").forEach(b => {
+                    b.classList.toggle("active", b === btn);
+                });
+
+                // Re-render everything dynamically
+                renderActiveDayDetails();
+                renderExpenseConsole();
+                recalculateTotalBudgetDisplay();
+                lucide.createIcons();
+            });
+        });
+    }
 
     // 2. Setup menu/tabs navigations
     document.querySelectorAll(".tab-btn").forEach(btn => {

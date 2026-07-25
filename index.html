@@ -25,6 +25,15 @@
                     </div>
                 </div>
             </div>
+
+            <!-- Currency Toggle -->
+            <div class="currency-toggle-wrapper">
+                <span class="currency-label"><i data-lucide="coins"></i> Currency:</span>
+                <div class="currency-toggle-switch" id="currency-toggle">
+                    <button class="currency-toggle-btn active" data-curr="SGD">S$ (SGD)</button>
+                    <button class="currency-toggle-btn" data-curr="USD">$ (USD)</button>
+                </div>
+            </div>
             
             <!-- Global Stats Bar -->
             <div class="global-stats">
@@ -278,7 +287,7 @@
                                 </svg>
                                 <div class="gauge-text">
                                     <span class="gauge-value" id="total-calc-display">$4,696.99</span>
-                                    <span class="gauge-label">Total Cost (USD)</span>
+                                    <span class="gauge-label" id="total-calc-label">Total Cost (USD)</span>
                                 </div>
                             </div>
                             
@@ -286,7 +295,7 @@
                             <div class="expense-comparison">
                                 <div class="comp-row">
                                     <span>Original Sheet Total:</span>
-                                    <span class="original-val">$4,696.99</span>
+                                    <span class="original-val" id="original-val-display">$4,696.99</span>
                                 </div>
                                 <div class="comp-row highlight">
                                     <span>Current Active Budget:</span>
@@ -341,7 +350,7 @@
                                         <th>HB</th>
                                         <th>WM</th>
                                         <th>Tub</th>
-                                        <th class="text-right">Price (USD)</th>
+                                        <th class="text-right" id="price-column-header">Price (USD)</th>
                                     </tr>
                                 </thead>
                                 <tbody id="expense-table-body">
